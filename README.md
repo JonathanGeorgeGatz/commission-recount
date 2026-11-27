@@ -2,8 +2,8 @@
 
 Free, single-file commission audit tool from the **Build It With AI** YouTube series (Episode 29).
 
-Open **index.html** in any browser (or use the live page). Paste one month of deals, your tier
-settings, and what you actually paid each rep. It recomputes every commission with **marginal
+Open **index.html** in any browser (or use the live page). Drop in (or paste) one month of deals,
+your tier settings, and what you actually paid each rep — or press **Try the sample business**. It recomputes every commission with **marginal
 tiers** — splits validated to 100%, pending deals set aside, refunds clawed back at the rep's
 share — and shows exactly who was overpaid and who was shorted. Everything runs in your browser;
 nothing is uploaded, nothing is stored.
